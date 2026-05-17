@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+qdrant-client
+sentence-transformers
+python-dotenv
+openai
+numpy
+pydantic
+requests
+langchain
+langchain-openai
+tiktoken
+langgraph
+langsmith
